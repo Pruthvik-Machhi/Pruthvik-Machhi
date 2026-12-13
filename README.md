@@ -1,2 +1,5 @@
-__- 👋 Hi, I'm Pruthvik Machhi, an AI/ML Engineer and Master's student specializing in Artificial Intelligence and Machine Learning. I'm passionate about building innovative AI/ML solutions and intelligent products, exploring Deep Learning, Generative AI, and Large Language Models (LLMs), and turning ideas into real-world applications. 🚀__
+👋 Hi, I'm Pruthvik Machhi, an AI/ML Engineer.
 
+🚀 Building AI/ML Solutions & Products that solve real-world problems.
+
+🎓 Education: Master's in Artificial Intelligence & Machine Learning (AI/ML).
